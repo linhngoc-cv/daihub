@@ -1,0 +1,11 @@
+Package: daihub
+Type: Package
+Title: Descriptive, Comparative and Regression Tables
+Version: 0.8.0
+Authors@R: person("Linh Ngoc", role = c("aut", "cre"), email = "hoanglelinhngoc@gmail.com")
+Description: Creates descriptive, group comparison, logistic, modified Poisson,
+    linear and stratified regression tables.
+License: GPL-3
+Encoding: UTF-8
+Imports: stats, utils, tools
+Suggests: htmltools, knitr, flextable, officer, openxlsx
